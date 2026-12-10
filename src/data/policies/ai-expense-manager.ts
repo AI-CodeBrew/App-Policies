@@ -62,6 +62,106 @@ export const aiExpenseManager: AppPolicy = {
     questionsNote:
       "If you have any questions about this process, contact us at fynktech@gmail.com. To stop using the WhatsApp assistant without deleting your account, unlink your number on the WhatsApp Assistant screen in the App.",
   },
+  terms: {
+    effectiveDate: "December 10, 2026",
+    lastUpdated: "December 10, 2026",
+    intro: [
+      'These Terms of Service ("Terms") govern your use of AI Expense Manager ("the App"), including its AI assistant on WhatsApp. By creating an account, messaging our WhatsApp number, or otherwise using the App, you agree to these Terms. If you do not agree, please do not use the App.',
+    ],
+    sections: [
+      {
+        id: "accounts",
+        title: "1. Accounts",
+        content: [
+          "You may create an account using an email address and password, or by signing in with Google. You are responsible for keeping your login details secure, for all activity under your account, and for the accuracy of the information you enter.",
+        ],
+      },
+      {
+        id: "the-service",
+        title: "2. The Service",
+        content: [
+          "AI Expense Manager is a personal finance tracking tool. It records the information you provide and uses AI to read expenses and answer questions about them. It does not process, hold, or transfer money, and it does not provide financial, tax, or legal advice.",
+        ],
+      },
+      {
+        id: "ai-answers",
+        title: "3. AI-Generated Answers",
+        content: [
+          "Replies from the AI assistant, and expenses read from voice notes or bill photos, are generated automatically and may contain mistakes. Check important figures before relying on them.",
+        ],
+      },
+      {
+        id: "whatsapp",
+        title: "4. WhatsApp",
+        content: [
+          "By linking your number or messaging our WhatsApp number, you agree to receive replies from us on WhatsApp. You can unlink your number at any time in the App. Your use of WhatsApp is also subject to WhatsApp's own terms.",
+        ],
+      },
+      {
+        id: "groups",
+        title: "5. Groups and Members",
+        content: [
+          "Group expenses, splits, payments, and balances are shared with every member of the group. Balances are a record to help members settle up; they are not a legal or financial claim, and any actual payment between members happens outside the App.",
+        ],
+        bullets: [
+          "A group owner must only invite people who agree to share expenses this way.",
+          "The group owner can remove members or delete the group. Expenses a removed member was part of stay in the group so balances remain correct.",
+          "You are responsible for the accuracy of the expenses and amounts you add to a group.",
+        ],
+      },
+      {
+        id: "acceptable-use",
+        title: "6. Acceptable Use",
+        content: [],
+        bullets: [
+          "Do not use the App for any unlawful purpose, or to harass, abuse, or harm other people.",
+          "Do not attempt to access other users' data, or to disrupt, reverse engineer, or gain unauthorized access to the App or its backend systems.",
+          "Do not send unlawful or abusive content through the App or WhatsApp.",
+        ],
+      },
+      {
+        id: "your-content",
+        title: "7. Your Content",
+        content: [
+          "You keep ownership of the content you submit, such as transactions, notes, messages, voice notes, and photos. You give us a limited license to store, process, and display it only as needed to provide the App — for example, showing a group expense to the other members of that group. Our Privacy Policy explains how this data is handled.",
+        ],
+      },
+      {
+        id: "warranties",
+        title: "8. Disclaimer of Warranties",
+        content: [
+          'The App is provided "as is" and "as available", without warranties of any kind. We do not guarantee that the App will be uninterrupted, error-free, or that AI-generated results will be accurate.',
+        ],
+      },
+      {
+        id: "liability",
+        title: "9. Limitation of Liability",
+        content: [
+          "To the extent permitted by law, we are not liable for any losses arising from your use of the App, or from decisions you make based on information shown in it.",
+        ],
+      },
+      {
+        id: "termination",
+        title: "10. Termination",
+        content: [
+          "You may stop using the App at any time and request deletion of your account through our Delete Account page. We may suspend or end access for accounts that break these Terms.",
+        ],
+      },
+      {
+        id: "changes",
+        title: "11. Changes to These Terms",
+        content: [
+          "We may update these Terms from time to time. Changes will be posted on this page with an updated revision date. Continuing to use the App after changes means you accept the updated Terms.",
+        ],
+      },
+      {
+        id: "contact",
+        title: "12. Contact Us",
+        content: ["Questions about these Terms? Contact us at:"],
+        bullets: ["App Name: AI Expense Manager", "Email: fynktech@gmail.com"],
+      },
+    ],
+  },
   intro: [
     'AI Expense Manager ("the App") helps you track income and expenses, set budget categories and savings goals, log expenses and ask questions through our AI assistant on WhatsApp, and share expenses with other people in groups. This policy explains what information the App collects, how it is used, where it is stored, and your choices.',
     "It applies to people who use the App and to people who only use our WhatsApp number as members of a group.",
@@ -122,7 +222,7 @@ export const aiExpenseManager: AppPolicy = {
       id: "storage-third-parties",
       title: "5. Where Your Data Is Stored & Third Parties",
       content: [
-        "All app data — account, transactions, budgets, goals, groups, chat history, and feedback — is stored in a MongoDB Atlas database, accessed only through our own backend API, hosted on Render.",
+        "All app data — account, transactions, budgets, goals, groups, chat history, and feedback — is stored in a MongoDB Atlas database, accessed only through our own backend API, hosted on Fly.io.",
         "We use these service providers to run the App:",
       ],
       bullets: [
